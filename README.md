@@ -6,7 +6,7 @@
 
 `root@r3con-ng:~$ ./initialize_profile.sh`
 
-**VAIBHAV PANDEY · SOFTWARE DEVELOPMENT · CYBERSECURITY · ENGINEERING**
+**VAIBHAV PANDEY · TECHNOLOGY GENERALIST · SOFTWARE · CYBERSECURITY · AI-AUGMENTED DEVELOPMENT**
 
 <a href="https://vaibhav-pandey.cv/">
   <img src="https://img.shields.io/badge/PROFESSIONAL_PORTFOLIO-vaibhav--pandey.cv-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Professional portfolio">
@@ -39,9 +39,11 @@ Vaibhav Pandey
 Learn deeply. Build practically. Understand how technology works.
 ```
 
-I'm a **B.Tech Mechanical Engineering student at Rewa Engineering College (RGPV)** with a strong interest in software development, cybersecurity, Linux, and emerging technologies.
+I'm a **B.Tech Mechanical Engineering student at Rewa Engineering College (RGPV)** building practical experience across software development, cybersecurity, Linux, and emerging technologies.
 
-I enjoy exploring how systems work, developing useful web applications, and learning the fundamentals behind secure and reliable software. I’m currently strengthening my programming and computer science foundations while building projects and practising in authorized learning environments.
+I use AI as a development aid to research problems, plan approaches, explore implementations, debug issues, integrate components, and improve productivity. I treat generated output as a starting point: I review suggestions, make implementation decisions, and work to validate behavior rather than presenting AI output as automatically correct.
+
+I'm continuing to strengthen my programming and computer science foundations while building projects and practising in authorized learning environments.
 
 ---
 
@@ -76,6 +78,7 @@ I maintain **two versions of the same personal portfolio**. They present the sam
 
 - **Linux & command line:** Arch Linux, terminal workflows, system fundamentals.
 - **Programming & scripting:** Python, JavaScript, and Bash scripting.
+- **AI-augmented workflows:** using AI tools for research, planning, implementation assistance, debugging, integration, and validation.
 - **Cybersecurity:** Networking fundamentals, web security concepts, CTFs, and authorized lab practice.
 - **Web development:** HTML, CSS, JavaScript, React, and modern web technologies.
 - **Computer science foundations:** OOP, Data Structures & Algorithms, and DBMS.
@@ -102,7 +105,7 @@ I maintain **two versions of the same personal portfolio**. They present the sam
   Rewa Engineering College · Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)
 
 - **Industrial training & exposure**  
-  BHEL, Bhopal · UltraTech Cement Ltd., Bela Cement Works · VTL, Rewa
+  BHEL, Bhopal · VTL, Rewa
 
 - **Additional learning**  
   Cybersecurity fundamentals, technical workshops, hackathons, and hands-on project development.
@@ -146,7 +149,21 @@ The project is being developed with **Python, FastAPI, HTML, CSS, and JavaScript
 
 ---
 
-## `05 // CURRENT FOCUS`
+## `05 // AI-AUGMENTED DEVELOPMENT`
+
+I use AI tools as part of a human-directed workflow:
+
+1. **Plan:** clarify requirements, constraints, and possible approaches.
+2. **Develop:** use AI assistance to explore and implement components.
+3. **Debug:** investigate errors and evaluate proposed fixes.
+4. **Integrate:** connect components and review compatibility.
+5. **Validate:** run relevant checks, inspect behavior, and document limitations.
+
+AI assistance is not a substitute for understanding or verification. Project-specific details and current test coverage are documented in each repository.
+
+---
+
+## `06 // CURRENT FOCUS`
 
 - Strengthening Python, JavaScript, and Bash fundamentals.
 - Practising problem-solving, OOP, DSA, and DBMS.
@@ -157,7 +174,7 @@ The project is being developed with **Python, FastAPI, HTML, CSS, and JavaScript
 
 ---
 
-## `06 // CONNECT`
+## `07 // CONNECT`
 
 <div align="center">
 
