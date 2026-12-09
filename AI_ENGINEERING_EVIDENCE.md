@@ -41,6 +41,9 @@ Checks run against the local repositories on 10 December 2026. These results cov
 | Legal Lite | Curated synthetic evaluation | 10/10 prepared Q&A cases, 18/18 rule fixtures, and 12/12 retrieval queries passed; this is fixture regression, not an independent accuracy benchmark |
 | KisanConnect | Vite production build | Passed |
 | Sakura Calc | Vite production build | Passed |
+| Technical portfolio | Playwright browser suite | 6 passed |
+| Technical portfolio | Vite production build | Passed (non-blocking generated-script warning) |
+| Professional portfolio | ESLint and Next.js production build | Passed |
 | Guide-Motion, Diet Chart Generator, CraveCart, Project Awakened, KisanConnect | JavaScript syntax checks | Passed |
 | Shape Squad Fitness Centre planning repository | Documentation-only inspection | No application build is applicable |
 
