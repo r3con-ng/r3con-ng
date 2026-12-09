@@ -20,8 +20,6 @@ There are two distinct things:
 | [Project Awakened](https://github.com/r3con-ng/Project-Awakened) | Static HTML/CSS/JavaScript fitness and habit-tracking prototype with browser-local persistence. | No AI functionality is claimed. |
 | [Guide-Motion](https://github.com/r3con-ng/Guide-Motion) | Static railway travel companion prototype with localization and local sample workflows. | No AI functionality is claimed. |
 | [Diet Chart Generator](https://github.com/r3con-ng/Diet-chart), [CraveCart](https://github.com/r3con-ng/Crave-Cart), [Sakura Calc](https://github.com/r3con-ng/Sakura-Calc), [Shape Squad Fitness Centre](https://github.com/r3con-ng/SHAPE-SQUAD-FITNESS-CENTRE) | Browser-based tools, a storefront prototype, a calculator, and a planning/specification repository. | These are software projects, not AI products. Planned features are not described as implemented. |
-
-
 | [GitHub profile](https://github.com/r3con-ng) | Curated profile README, project index, portfolio links, and transparent AI-assisted-development disclosure. | Presentation/documentation only; no AI product functionality is claimed. |
 | [Technical portfolio](https://github.com/r3con-ng/my-technical-portfolio) | React/Vite portfolio with project discovery, interactive terminal-style UI, and browser regression tests. | AI is documented as a development aid; the portfolio itself does not claim AI product functionality. |
 | [Professional portfolio](https://github.com/r3con-ng/my-professional-portfolio) | Next.js/React/TypeScript portfolio presenting education, skills, projects, and milestones. | AI is documented as a development aid; the portfolio itself does not claim AI product functionality. |
