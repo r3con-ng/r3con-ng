@@ -104,8 +104,8 @@ I maintain **two versions of the same personal portfolio**. They present the sam
 - **B.Tech — Mechanical Engineering**  
   Rewa Engineering College · Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)
 
-- **Industrial training & exposure**  
-  BHEL, Bhopal · VTL, Rewa
+- **Industrial training**
+  15-day training · BHEL, Bhopal (August 2026)
 
 - **Additional learning**  
   Cybersecurity fundamentals, technical workshops, hackathons, and hands-on project development.
@@ -122,17 +122,15 @@ For details about my education, training, and professional journey, visit [vaibh
   <img src="https://img.shields.io/badge/FEATURED_PROJECT-39FF88?style=for-the-badge&logo=github&logoColor=111111&labelColor=111111" alt="Featured project">
 </a>
 <img src="https://img.shields.io/badge/Python-FastAPI-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python and FastAPI">
-<img src="https://img.shields.io/badge/JavaScript-HTML-CSS-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript, HTML and CSS">
+<img src="https://img.shields.io/badge/React-TypeScript-Vite-3178C6?style=flat-square&logo=react&logoColor=white" alt="React, TypeScript and Vite">
 
-**TrustLens AI** is a digital-safety project focused on helping people assess suspicious online activity and understand common scam warning signs.
+**TrustLens AI** is a digital-safety application with five analysis flows: URLs, messages, call transcripts, emails, and QR codes. The React/TypeScript/Vite frontend connects to a Python FastAPI backend.
 
-- **URL Shield** — inspect suspicious links and identify phishing-related indicators.
-- **Message Shield** — analyse suspicious messages for scam patterns and manipulative language.
-- **Call Shield** — assess suspicious call details or transcripts for potential fraud indicators.
+- **Deterministic analysis:** input-specific checks produce evidence-linked reports and explicit inconclusive outcomes.
+- **Optional integrations:** URL reputation snapshots and a language-model path can be enabled by configuration; model assistance may order existing evidence but does not create findings.
+- **Model evaluation:** bundled URL and SMS classifiers remain in shadow mode and do not affect user-facing assessments. Their current evaluation does not justify promoting them as evidence.
 
-The project is being developed with **Python, FastAPI, HTML, CSS, and JavaScript**. Its current analysis uses rule-based checks and explanatory risk indicators; trained machine-learning detection and live threat-intelligence integrations are not claimed as implemented.
-
-**Project direction:** make digital-safety checks understandable, explain why something may be risky, and provide practical next steps—not just a risk label.
+TrustLens is a decision-support prototype, not a guarantee that a link or message is safe. See the [model card](https://github.com/r3con-ng/Trustlens-AI/tree/main/ml) for evaluation and limitations.
 
 [Explore TrustLens AI on GitHub →](https://github.com/r3con-ng/Trustlens-AI)
 
@@ -143,7 +141,7 @@ The project is being developed with **Python, FastAPI, HTML, CSS, and JavaScript
 | **KisanConnect** | Farmer-to-consumer marketplace prototype developed with Team Straw Hats for BGI Hackathon 2026. | [View project](https://github.com/r3con-ng/KisanConnect) |
 | **Guide-Motion** | Railway travel companion concept covering train journeys and passenger facilities. | [View project](https://github.com/r3con-ng/Guide-Motion) |
 | **Diet Chart Generator** | Browser-based diet chart application for Shape Squad Fitness Centre. | [View project](https://github.com/r3con-ng/Diet-chart) |
-| **Legal Lite** | Legal document simplifier prototype for rental agreements, contracts, and GST-related documents, with red-flag clause detection. | [View project](https://github.com/r3con-ng/Legal-Lite) |
+| **Legal Lite** | Privacy-first Indian rental-agreement assistant with PDF/DOCX extraction, evidence-linked review flags, grounded Q&A, optional Ollama inference, and deterministic fallbacks. Not legal advice. | [View project](https://github.com/r3con-ng/Legal-Lite) |
 | **CraveCart** | Responsive food-ordering storefront prototype. | [View project](https://github.com/r3con-ng/Crave-Cart) |
 
 [Explore all repositories →](https://github.com/r3con-ng?tab=repositories)
@@ -160,7 +158,9 @@ I use AI tools as part of a human-directed workflow:
 4. **Integrate:** connect components and review compatibility.
 5. **Validate:** run relevant checks, inspect behavior, and document limitations.
 
-AI assistance is not a substitute for understanding or verification. Project-specific details and current test coverage are documented in each repository.
+AI assistance is not a substitute for understanding or verification. Product AI is separate from AI-assisted development: TrustLens keeps its classifiers in shadow mode, while Legal Lite uses optional local model inference with deterministic fallbacks. I document model limitations and validation status rather than treating generated output as authoritative.
+
+For the implementation evidence, evaluation results, skipped checks, and project boundaries, see [AI Engineering Evidence](AI_ENGINEERING_EVIDENCE.md).
 
 ---
 
@@ -168,7 +168,7 @@ AI assistance is not a substitute for understanding or verification. Project-spe
 
 - Strengthening Python, JavaScript, and Bash fundamentals.
 - Practising problem-solving, OOP, DSA, and DBMS.
-- Actively developing **TrustLens AI** and exploring practical approaches to digital scam detection.
+- Developing **TrustLens AI** and **Legal Lite**, with an emphasis on evidence, privacy, deterministic fallbacks, and honest model evaluation.
 - Building practical web development projects.
 - Learning networking and cybersecurity through guided labs and CTF challenges.
 - Improving software engineering habits through consistent building and iteration.
