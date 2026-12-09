@@ -175,7 +175,16 @@ For the implementation evidence, evaluation results, skipped checks, and project
 
 ---
 
-## `07 // CONNECT`
+## `07 // GITHUB ACTIVITY`
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub activity statistics" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Languages across public repositories" />
+</p>
+
+<sub>Automatically refreshed. Repository activity and language totals change over time.</sub>
+
+## `08 // CONNECT`
 
 <div align="center">
 
