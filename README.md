@@ -143,6 +143,7 @@ The project is being developed with **Python, FastAPI, HTML, CSS, and JavaScript
 | **KisanConnect** | Farmer-to-consumer marketplace prototype developed with Team Straw Hats for BGI Hackathon 2026. | [View project](https://github.com/r3con-ng/KisanConnect) |
 | **Guide-Motion** | Railway travel companion concept covering train journeys and passenger facilities. | [View project](https://github.com/r3con-ng/Guide-Motion) |
 | **Diet Chart Generator** | Browser-based diet chart application for Shape Squad Fitness Centre. | [View project](https://github.com/r3con-ng/Diet-chart) |
+| **Legal Lite** | Legal document simplifier prototype for rental agreements, contracts, and GST-related documents, with red-flag clause detection. | [View project](https://github.com/r3con-ng/Legal-Lite) |
 | **CraveCart** | Responsive food-ordering storefront prototype. | [View project](https://github.com/r3con-ng/Crave-Cart) |
 
 [Explore all repositories →](https://github.com/r3con-ng?tab=repositories)
