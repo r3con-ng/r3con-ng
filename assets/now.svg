@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-label="Rotating current focus: building software, learning cybersecurity, and exploring Linux">
+<defs><linearGradient id="n" x2="1" y2="0"><stop stop-color="#0c1510"/><stop offset=".5" stop-color="#101d14"/><stop offset="1" stop-color="#0c1510"/></linearGradient></defs>
+<rect width="1200" height="112" rx="14" fill="url(#n)" stroke="#25452f"/>
+<text x="32" y="34" fill="#39ff88" font-family="monospace" font-size="13">CURRENT_FOCUS</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="600" fill="#e5f4e9">
+<text x="32" y="76" opacity="1">Building practical software and AI-assisted tools.<animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;.27;.32;.64;.96;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="32" y="76" opacity="0">Learning cybersecurity through CTFs and authorised labs.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.28;.34;.61;.67;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="32" y="76" opacity="0">Exploring Linux, networks and computer science fundamentals.<animate attributeName="opacity" values="0;0;0;0;1;1" keyTimes="0;.30;.62;.68;.74;1" dur="12s" repeatCount="indefinite"/></text>
+</g>
+<circle cx="1150" cy="56" r="6" fill="#39ff88"><animate attributeName="opacity" values="1;.35;1" dur="1.5s" repeatCount="indefinite"/></circle>
+</svg>

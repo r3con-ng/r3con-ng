@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="./assets/dark-andr0xy-hero.svg" width="100%" alt="Dark Andr0xy — software, cybersecurity and Linux"/>
+<img src="./assets/dark-andr0xy-hero.svg" width="100%" alt="Dark Andr0xy — software development, cybersecurity and Linux"/>
+<img src="./assets/now.svg" width="100%" alt="Rotating current focus panel"/>
 
 [![Professional Portfolio](https://img.shields.io/badge/Professional%20Portfolio-vaibhav--pandey.cv-f2f5f2?style=for-the-badge&logo=googlechrome&logoColor=111111)](https://vaibhav-pandey.cv/)
 [![Terminal Portfolio](https://img.shields.io/badge/Terminal%20Portfolio-r3con--ng.vercel.app-39ff88?style=for-the-badge&logo=gnubash&logoColor=07110b&labelColor=101713)](https://r3con-ng.vercel.app/)
@@ -20,7 +21,7 @@ I'm **Vaibhav Pandey**, a B.Tech Mechanical Engineering student at **Rewa Engine
 My approach is practical: understand the problem, build something useful, inspect how it behaves, and be transparent about what is—and isn't—validated. I use AI tools as development assistance, not as a substitute for understanding, review, or testing.
 
 - **Currently learning:** Python, JavaScript, Linux, networking, and computer science fundamentals.
-- **Building:** practical web applications and experiments in AI-assisted software.
+- **Building:** practical web applications, developer tools, and AI-assisted software experiments.
 - **Security practice:** CTFs, personal labs, and authorized environments.
 
 ## `featured work`
@@ -33,7 +34,7 @@ My approach is practical: understand the problem, build something useful, inspec
 
 **Digital safety · Scam analysis**
 
-A digital-safety prototype that analyses URLs, messages, call transcripts, emails, and QR codes. Built around evidence-linked checks, explicit inconclusive outcomes, and optional AI assistance.
+A digital-safety application that analyses URLs, messages, call transcripts, emails, and QR codes with evidence-linked checks and explicit inconclusive outcomes.
 
 [Repository](https://github.com/r3con-ng/Trustlens-AI) · [Live demo](https://trustlens-ai-ng.vercel.app/)
 
@@ -44,9 +45,9 @@ A digital-safety prototype that analyses URLs, messages, call transcripts, email
 
 **Document understanding · Legal-tech prototype**
 
-An Indian rental-agreement assistant with document extraction, evidence-linked review flags, grounded Q&A, optional local-model inference, and deterministic fallbacks. Not legal advice.
+An Indian rental-agreement assistant with document extraction, evidence-linked review flags, document-grounded Q&A, and optional local-model inference. Not legal advice.
 
-[Repository](https://github.com/r3con-ng/Legal-Lite)
+[Repository](https://github.com/r3con-ng/Legal-Lite) · [Live demo](https://legal-lite-ng.vercel.app/)
 
 </td>
 </tr>
@@ -55,9 +56,9 @@ An Indian rental-agreement assistant with document extraction, evidence-linked r
 
 ### [GradForge](https://github.com/r3con-ng/GradForge)
 
-**Machine learning education · Interactive learning**
+**Automatic differentiation · ML education**
 
-An interactive learning project focused on computational graphs, forward propagation, backpropagation, and chain-rule contributions.
+An educational autodiff framework built from first principles, with a browser graph explorer for inspecting computation graphs and gradients.
 
 [Repository](https://github.com/r3con-ng/GradForge)
 
@@ -66,9 +67,9 @@ An interactive learning project focused on computational graphs, forward propaga
 
 ### [DevVault](https://github.com/r3con-ng/DevVault)
 
-**Developer learning · Resource hub**
+**Developer discovery · Learning platform**
 
-A browser-based developer resource experience inspired by curated technical learning platforms, built with a lightweight HTML, CSS, and JavaScript frontend.
+A community-curated video discovery platform with Daily Mix, search, personalised recommendations, learning paths, and a local-first video library.
 
 [Repository](https://github.com/r3con-ng/DevVault)
 
@@ -80,10 +81,10 @@ A browser-based developer resource experience inspired by curated technical lear
 
 | Project | What it explores |
 |---|---|
-| [KisanConnect](https://github.com/r3con-ng/KisanConnect) | Farmer-to-consumer marketplace prototype developed with Team Straw Hats for BGI Hackathon 2026. |
+| [KisanConnect](https://github.com/r3con-ng/KisanConnect) | Farmer-to-consumer marketplace prototype built with Team Straw Hats; advanced to the final day of BGI Hackathon 2026. |
 | [Guide-Motion](https://github.com/r3con-ng/Guide-Motion) | Indian railway-inspired passenger journey and information experience. |
-| [Sakura-Calc](https://github.com/r3con-ng/Sakura-Calc) | Lightweight calculator project with a simple web interface. |
-| [Diet Chart Generator](https://github.com/r3con-ng/Diet-chart) | Browser-based diet chart application concept. |
+| [Sakura-Calc](https://github.com/r3con-ng/Sakura-Calc) | Anime-themed calculator built with React and Vite. |
+| [Diet Chart Generator](https://github.com/r3con-ng/Diet-chart) | Browser-based meal planning and nutrition chart builder. |
 | [CraveCart](https://github.com/r3con-ng/Crave-Cart) | Responsive food-ordering storefront prototype. |
 
 [Browse all repositories →](https://github.com/r3con-ng?tab=repositories)
@@ -107,7 +108,7 @@ A browser-based developer resource experience inspired by curated technical lear
 | Linux & CLI | Arch-based Linux, terminal workflows, system fundamentals |
 | Programming | Python, JavaScript, Bash |
 | Web development | HTML, CSS, JavaScript, React |
-| Cybersecurity | Networking, web security concepts, CTFs, authorized labs |
+| Cybersecurity | Networking, web security concepts, CTFs, authorised labs |
 | CS foundations | OOP, DSA, DBMS |
 | AI-assisted engineering | Research, implementation support, debugging, integration, validation |
 
@@ -115,7 +116,7 @@ A browser-based developer resource experience inspired by curated technical lear
 
 ## `education & experience`
 
-- **B.Tech — Mechanical Engineering** · Rewa Engineering College, RGPV.
+- **B.Tech — Mechanical Engineering** · Rewa Engineering College, RGPV · Expected 2027.
 - **Industrial training** · 15-day vacation training at BHEL, Bhopal (2026).
 - **Project experience** · Hackathons, technical workshops, and independent software projects.
 
@@ -133,6 +134,20 @@ For the fuller professional profile, see [vaibhav-pandey.cv](https://vaibhav-pan
 
 AI tools can assist throughout this workflow, but generated output is reviewed and tested. I aim to distinguish prototypes from production-ready systems and measured results from assumptions.
 
+## `github activity`
+
+<div align="center">
+
+<img src="./profile/stats.svg" width="100%" alt="Automatically refreshed GitHub statistics"/>
+
+<img src="./profile/city-3d.svg" width="100%" alt="Animated isometric contribution city for the last 12 months"/>
+
+<img src="./profile/fish.svg" width="100%" alt="Animated fish tank showing the contribution calendar; the fish follows empty days"/>
+
+</div>
+
+<sub>Generated from GitHub's contribution calendar and public owned repositories. Refreshed daily at 06:00 India Standard Time. Statistics are snapshots and may lag behind GitHub's live profile.</sub>
+
 ## `currently exploring`
 
 - Strengthening Python, JavaScript, and Bash fundamentals.
@@ -140,18 +155,6 @@ AI tools can assist throughout this workflow, but generated output is reviewed a
 - Building TrustLens AI, Legal Lite, GradForge, and DevVault.
 - Learning networking and cybersecurity through CTFs and guided labs.
 - Improving testing, documentation, accessibility, and software engineering habits.
-
-## `github activity`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=r3con-ng&show_icons=true&hide_border=true&bg_color=0b100d&title_color=39ff88&text_color=c7d3ca&icon_color=39ff88&include_all_commits=true" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=r3con-ng&layout=compact&hide_border=true&bg_color=0b100d&title_color=39ff88&text_color=c7d3ca" height="165" alt="Most used languages"/>
-<img src="https://streak-stats.demolab.com?user=r3con-ng&hide_border=true&background=0b100d&ring=39ff88&fire=39ff88&currStreakLabel=39ff88&sideLabels=c7d3ca&dates=829187" width="70%" alt="GitHub contribution streak"/>
-
-</div>
-
-<sub>Stats are provided by external services and may be temporarily unavailable or cached. They are not a substitute for reviewing the repositories themselves.</sub>
 
 ## `connect`
 
@@ -164,3 +167,7 @@ AI tools can assist throughout this workflow, but generated output is reviewed a
 `DARK ANDR0XY` · `r3con-ng`
 
 </div>
+
+---
+
+<sub>Contribution visual concept inspired by the [GitHub Profile Alive guide](https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile). The SVG generator and workflow in this repository are independently implemented for this profile.</sub>
