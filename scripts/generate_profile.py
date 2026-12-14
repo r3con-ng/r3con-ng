@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build Dark Andr0xy's live contribution SVGs using GitHub GraphQL and stdlib only."""
 import datetime as dt
+import colorsys
 import html
 import json
 import math
@@ -73,13 +74,13 @@ def city(d):
         x=30+(i*197)%850; y=35+(i*83)%230
         out.append(f'<circle cx="{x}" cy="{y}" r="1.2" fill="#e4ffeb" opacity=".35"><animate attributeName="opacity" values=".1;.7;.1" dur="{3+i%5}s" repeatCount="indefinite"/></circle>')
     for w,day,count in cells:
-        x=155+w*13.2-day*6.6; y=320+w*2.8+day*9.0; h=3 if not count else 7+78*(count/mx)**.62
-        a=(x,y-h); b=(x+8,y+4-h); c=(x,y+8-h); e=(x-8,y+4-h)
+        x=155+w*14-day*7; y=310+w*3+day*8; h=3 if not count else 7+78*(count/mx)**.62
+        a=(x,y-h); b=(x+5,y+3-h); c=(x,y+6-h); e=(x-5,y+3-h)
         if count:
-            top=f'hsl(140 78% {min(82,48+int(28*count/mx))}%)'; left='#1c7844'; right='#145331'
+            light=min(.76,.48+.28*count/mx); rgb=colorsys.hls_to_rgb(140/360,light,.78); top='#'+''.join(f'{round(v*255):02x}' for v in rgb); left='#1c7844'; right='#145331'
         else: top='#14251a'; left='#0e1a12'; right='#102016'
-        out.append(f'<polygon points="{x-8},{y+4} {x},{y+8} {c[0]},{c[1]} {e[0]},{e[1]}" fill="{left}"/>')
-        out.append(f'<polygon points="{x+8},{y+4} {x},{y+8} {c[0]},{c[1]} {b[0]},{b[1]}" fill="{right}"/>')
+        out.append(f'<polygon points="{x-5},{y+3} {x},{y+6} {c[0]},{c[1]} {e[0]},{e[1]}" fill="{left}"/>')
+        out.append(f'<polygon points="{x+5},{y+3} {x},{y+6} {c[0]},{c[1]} {b[0]},{b[1]}" fill="{right}"/>')
         out.append(f'<polygon points="{a[0]},{a[1]} {b[0]},{b[1]} {c[0]},{c[1]} {e[0]},{e[1]}" fill="{top}" stroke="#baffce" stroke-opacity=".2" stroke-width=".4"><animate attributeName="opacity" values=".85;1;.85" dur="{3+w%4}s" repeatCount="indefinite"/></polygon>')
     out.append(f'<text x="40" y="55" fill="{ACCENT}" font-family="monospace" font-size="16">~/contribution-city</text><text x="40" y="102" fill="#e5f4e9" font-family="monospace" font-size="34" font-weight="700">{d["total"]:,}</text><text x="40" y="127" fill="#8da596" font-family="Arial" font-size="14">contributions · last 12 months</text>')
     metrics=[('COMMITS',d['commits']),('PULL REQUESTS',d['prs']),('STARS',d['stars']),('FORKS',d['forks']),('PUBLIC REPOS',d['repos']),('BEST STREAK',str(d['streak'])+' days')]
