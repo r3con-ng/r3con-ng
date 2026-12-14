@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CFG = json.loads((ROOT / 'profile/config.json').read_text())
 USER = CFG['username']
 ACCENT = CFG.get('accent', '#39ff88')
-QUERY = '''query($login:String!,$after:String,$from:DateTime!,$to:DateTime!){user(login:$login){name login repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,first:100,after:$after){totalCount pageInfo{hasNextPage endCursor} nodes{stargazerCount forkCount languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}} contributionsCollection(from:$from,to:$to){totalCommitContributions totalPullRequestContributions totalIssueContributions contributionCalendar{totalContributions weeks{contributionDays{contributionCount weekday date}}}}}}}'''
+QUERY = '''query($login:String!,$after:String,$from:DateTime!,$to:DateTime!){user(login:$login){name login repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,first:100,after:$after){totalCount pageInfo{hasNextPage endCursor} nodes{stargazerCount forkCount languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}} contributionsCollection(from:$from,to:$to){totalCommitContributions totalPullRequestContributions totalIssueContributions contributionCalendar{totalContributions weeks{contributionDays{contributionCount weekday date}}}}}}'''
 E = lambda x: html.escape(str(x), quote=True)
 
 
