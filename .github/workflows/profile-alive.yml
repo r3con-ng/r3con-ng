@@ -7,33 +7,54 @@ on:
       - "README.md"
       - "profile/config.json"
       - "scripts/generate_profile.py"
+      - "tests/**"
+      - ".github/workflows/profile-alive.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "profile/config.json"
+      - "scripts/**"
+      - "tests/**"
       - ".github/workflows/profile-alive.yml"
   schedule:
     - cron: "30 0 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: profile-alive-main
+  group: profile-alive-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  generate:
+  validate:
     runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Compile generator and tests
+        run: python3 -m py_compile scripts/generate_profile.py tests/test_profile.py
+      - name: Validate generated SVG structure
+        run: python3 -m unittest discover -s tests -v
+
+  generate:
+    if: github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Check out profile repository
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           ref: main
           persist-credentials: true
-
       - name: Generate contribution visuals and statistics
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_profile.py
-
       - name: Commit refreshed visuals
         run: |
           git config user.name "github-actions[bot]"
