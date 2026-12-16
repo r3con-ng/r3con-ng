@@ -27,6 +27,20 @@ I like tools that let you check their work. In **TrustLens AI**, you can inspect
 
 > **Open to collaboration and feedback.** I build with AI assistance where it is useful, and validate changes with tests, source review and practical engineering. These projects are works in progress.
 
+## Contribute to the projects
+
+Interested in Linux, AI fundamentals, accessibility, or developer tooling? **Contributions and constructive feedback are welcome.** Start with one of these scoped issues:
+
+| Project | Good first issue | Help wanted |
+| --- | --- | --- |
+| **Astra OS** | [Document Phase 1B prerequisites](https://github.com/r3con-ng/astra-os/issues/2) | [Hardware and VM test-report template](https://github.com/r3con-ng/astra-os/issues/3) |
+| **GradForge** | [Numerical gradient-check tutorial](https://github.com/r3con-ng/GradForge/issues/2) | [Accessible backprop playback design](https://github.com/r3con-ng/GradForge/issues/3) |
+| **GlideWren** | [First-run troubleshooting guide](https://github.com/r3con-ng/GlideWren/issues/2) | [Keyboard and cancellation test coverage](https://github.com/r3con-ng/GlideWren/issues/3) |
+
+**How to get started:** Read the repository's `CONTRIBUTING.md`, comment on the issue to coordinate scope, create a focused branch or fork, run the existing checks, and open a pull request. AI-assisted contributions are welcome with disclosure and independent verification. Never share secrets or test systems without authorization.
+
+[Browse good-first-issue opportunities](https://github.com/issues?q=is%3Aopen+user%3Ar3con-ng+label%3A%22good+first+issue%22)
+
 ## Featured projects
 
 <p align="center">
