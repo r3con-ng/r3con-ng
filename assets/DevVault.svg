@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="222" viewBox="0 0 540 222" role="img" aria-label="DevVault">
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0b1b19"/><stop offset="1" stop-color="#11272a"/></linearGradient></defs>
+<style>@keyframes draw{from{stroke-dashoffset:240}to{stroke-dashoffset:0}} @media(prefers-reduced-motion:no-preference){.icon{animation:draw 1.35s ease-out both;stroke-dasharray:240}}</style>
+<rect x="1" y="1" width="538" height="220" rx="19" stroke="#254039" fill="url(#bg)"/>
+<g font-family="Arial,sans-serif" fill="#f3fff9">
+ <text x="28" y="55" font-size="36" font-weight="bold">DevVault</text>
+ <text x="28" y="104" font-size="23" fill="#c8dbd6">Find developer videos, save a queue<tspan x="28" dy="30">and follow a learning path.</tspan></text>
+ <text x="28" y="191" font-family="monospace" font-size="19" fill="#c6b4ff">Search · Local-first library</text>
+</g>
+<g fill="none" stroke="#c6b4ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+ <path class="icon" transform="translate(478 48) scale(.83)" d="M-22-16H22V15H-22ZM-5-9L9 0-5 9ZM-13 23H13"/>
+ <path d="M471 194L487 178M472 178H487V193"/>
+</g></svg>

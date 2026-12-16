@@ -55,5 +55,26 @@ class ProfileVisualTests(unittest.TestCase):
             self.assertIn(label, svg)
 
 
+    def test_activity_has_only_aggregate_data(self):
+        data = fixture()
+        counts = [day["contributionCount"] for week in data["weeks"] for day in week["contributionDays"]]
+        data["total"] = sum(counts)
+        feed = GEN.activity(data)
+        self.assertEqual(feed["counts"], counts)
+        self.assertEqual(set(feed), {"counts", "start", "commits", "prs", "issues", "repos", "stars", "forks"})
+        data["weeks"][0]["contributionDays"].pop(2)
+        with self.assertRaises(ValueError):
+            GEN.activity(data)
+
+    def test_calendar_with_no_empty_days_or_one(self):
+        data = fixture()
+        for week in data["weeks"]:
+            for day in week["contributionDays"]:
+                day["contributionCount"] = 1
+        self.assertNotIn("animateMotion", GEN.fish(data))
+        data["weeks"][0]["contributionDays"][0]["contributionCount"] = 0
+        ET.fromstring(GEN.fish(data))
+        self.assertIn("animateMotion", GEN.fish(data))
+
 if __name__ == "__main__":
     unittest.main()
