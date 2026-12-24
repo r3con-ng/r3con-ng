@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://vaibhav-pandey.cv/"><img src="https://img.shields.io/badge/Portfolio-Professional-101820?style=for-the-badge&logo=vercel&logoColor=white" alt="Professional portfolio"></a>
   <a href="https://r3con-ng.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Terminal-146b53?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Terminal portfolio"></a>
+  <a href="https://vaibhav-pandey.cv/logs"><img src="https://img.shields.io/badge/Read-Engineering%20Journal-7a4f35?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Engineering Journal"></a>
   <a href="https://www.linkedin.com/in/vaibhavpandey2006/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
 </p>
 
@@ -11,7 +12,7 @@
   <a href="https://github.com/r3con-ng/r3con-ng/actions/workflows/profile-alive.yml"><img src="https://github.com/r3con-ng/r3con-ng/actions/workflows/profile-alive.yml/badge.svg" alt="Daily profile visuals workflow status"></a>
 </p>
 
-I’m **Vaibhav**, a mechanical engineering student at Rewa Engineering College (RGPV), graduating in 2027. I build software on Linux and practise security in CTFs and authorised labs.
+I’m **Vaibhav**, an engineering undergraduate and tech generalist studying mechanical engineering at Rewa Engineering College (RGPV), graduating in 2027. I build software on Linux, practise security in CTFs and authorised labs, and explore AI-assisted engineering.
 
 I like tools that let you check their work. In **TrustLens AI**, you can inspect the evidence behind a warning. In **GradForge**, you can follow a gradient back through the operations that produced it.
 
