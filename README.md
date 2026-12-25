@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://vaibhav-pandey.cv/"><img src="https://img.shields.io/badge/Portfolio-Professional-101820?style=for-the-badge&logo=vercel&logoColor=white" alt="Professional portfolio"></a>
-  <a href="https://r3con-ng.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Terminal-146b53?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Terminal portfolio"></a>
+  <a href="https://r3con-ng.xyz/"><img src="https://img.shields.io/badge/Portfolio-Terminal-146b53?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Terminal portfolio"></a>
   <a href="https://www.linkedin.com/in/vaibhavpandey2006/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
 </p>
 
@@ -71,7 +71,7 @@ Interested in Linux, AI fundamentals, accessibility, or developer tooling? **Con
 | --- | --- |
 | [Signal Hunt CTF ↗](https://vaibhav-pandey.cv/ctf.html) | Solve four safe beginner challenges, earn badges and save local progress. |
 | [Pixel Dash ↗](https://vaibhav-pandey.cv/game.html) | Play a touch-friendly arcade game with three difficulty modes and local high scores. |
-| [Terminal edition ↗](https://r3con-ng.vercel.app/) | Navigate the project explorer, command palette, learning journey and GitHub activity. |
+| [Terminal edition ↗](https://r3con-ng.xyz/) | Navigate the project explorer, command palette, learning journey and GitHub activity. |
 | [Professional edition ↗](https://vaibhav-pandey.cv/) | Browse projects, certifications and the interactive toolkit. |
 
 ## Workbench
