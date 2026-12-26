@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://vaibhav-pandey.cv/"><img src="https://img.shields.io/badge/Portfolio-Professional-101820?style=for-the-badge&logo=vercel&logoColor=white" alt="Professional portfolio"></a>
   <a href="https://r3con-ng.xyz/"><img src="https://img.shields.io/badge/Portfolio-Terminal-146b53?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Terminal portfolio"></a>
+  <a href="https://vaibhav-pandey.cv/logs"><img src="https://img.shields.io/badge/Read-Engineering%20Journal-7a4f35?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Engineering Journal"></a>
   <a href="https://www.linkedin.com/in/vaibhavpandey2006/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
 </p>
 
