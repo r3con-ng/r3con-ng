@@ -11,21 +11,37 @@
   <a href="https://github.com/r3con-ng/r3con-ng/actions/workflows/profile-alive.yml"><img src="https://github.com/r3con-ng/r3con-ng/actions/workflows/profile-alive.yml/badge.svg" alt="Daily profile visuals workflow status"></a>
 </p>
 
-I’m **Vaibhav**, a mechanical engineering student at Rewa Engineering College (RGPV), graduating in 2027. I build software on Linux and practise security in CTFs and authorised labs.
+I’m **Vaibhav Pandey**, a Mechanical Engineering undergraduate at Rewa Engineering College (RGPV), graduating in 2027. I explore software development, cybersecurity, applied AI and scientific computing, with a focus on practical engineering, reproducible testing and accessible tools.
 
-I like tools that let you check their work. In **TrustLens AI**, you can inspect the evidence behind a warning. In **GradForge**, you can follow a gradient back through the operations that produced it.
+I build with AI assistance where useful, review and test the resulting changes, and distinguish implemented features from experiments and planned work.
+
+## Featured projects
 
 <p align="center">
-  <a href="https://vaibhav-pandey.cv/ctf.html"><img src="https://img.shields.io/badge/%E2%9A%91-Signal%20Hunt%20CTF-1b4035?style=for-the-badge" alt="Play Signal Hunt CTF"></a>
-  <a href="https://vaibhav-pandey.cv/game.html"><img src="https://img.shields.io/badge/%E2%9C%A6-Pixel%20Dash%20Arcade-54407c?style=for-the-badge" alt="Play Pixel Dash"></a>
+  <a href="https://github.com/r3con-ng/GradForge"><img src="./assets/GradForge.svg" width="49%" alt="GradForge — Python, automatic differentiation and numerical gradient verification"/></a>
+  <a href="https://github.com/r3con-ng/DevVault"><img src="./assets/DevVault.svg" width="49%" alt="DevVault — web development, learning workflows and accessibility"/></a>
+  <a href="https://github.com/r3con-ng/Trustlens-AI"><img src="./assets/Trustlens-AI.svg" width="49%" alt="TrustLens AI — digital safety, AI integration and evidence-linked threat analysis"/></a>
+  <a href="https://github.com/r3con-ng/GlideWren"><img src="./assets/GlideWren.svg" width="49%" alt="GlideWren — experimental desktop tooling, accessibility and keyboard workflows"/></a>
+  <a href="https://github.com/r3con-ng/astra-os"><img src="./assets/astra-os.svg" width="49%" alt="Astra OS — Linux and educational systems engineering, under development"/></a>
+  <a href="https://github.com/r3con-ng/Legal-Lite"><img src="./assets/Legal-Lite.svg" width="49%" alt="Legal-Lite — document understanding, clause-linked findings and applied AI"/></a>
 </p>
 
-### Currently building
+| Project | What it demonstrates |
+| --- | --- |
+| [GradForge](https://github.com/r3con-ng/GradForge) | Automatic differentiation, computational graphs and numerical gradient checking. |
+| [DevVault](https://github.com/r3con-ng/DevVault) | Full-stack web development, user workflows and accessible interfaces. |
+| [TrustLens AI](https://github.com/r3con-ng/Trustlens-AI) | Security-minded AI integration and evidence-linked analysis. |
+| [GlideWren](https://github.com/r3con-ng/GlideWren) | Desktop automation experiments, accessible interaction and testable behavior. |
+| [Astra OS](https://github.com/r3con-ng/astra-os) | Educational Linux distribution development and systematic validation. |
+| [Legal-Lite](https://github.com/r3con-ng/Legal-Lite) | Document understanding and traceable, clause-linked AI findings. |
 
-<a href="https://github.com/r3con-ng/astra-os"><img src="./assets/astra-os.svg" width="49%" alt="Astra OS — India-first educational Debian/KDE distribution, under development"></a>
-<a href="https://github.com/r3con-ng/GlideWren"><img src="./assets/GlideWren.svg" width="49%" alt="GlideWren — experimental desktop automation tooling, under development"></a>
+**Try the demos** &nbsp; [TrustLens AI](https://trustlens-ai-ng.vercel.app/) · [Legal-Lite](https://legal-lite-ng.vercel.app/) · [DevVault](https://dev-vault-ng.vercel.app/)
 
-> **Open to collaboration and feedback.** I build with AI assistance where it is useful, and validate changes with tests, source review and practical engineering. These projects are works in progress.
+## Current learning and open-source focus
+
+- Accepted into **Winter of Code 6.0**; exploring MCP reliability, React SDK development and scientific Python. Project-specific selection and contributions are still pending.
+- Interested in practical testing, developer experience, numerical algorithms and secure AI integrations.
+- Continuing development of Astra OS and GlideWren, alongside learning and maintaining existing projects.
 
 ## Contribute to the projects
 
@@ -40,17 +56,6 @@ Interested in Linux, AI fundamentals, accessibility, or developer tooling? **Con
 **How to get started:** Read the repository's `CONTRIBUTING.md`, comment on the issue to coordinate scope, create a focused branch or fork, run the existing checks, and open a pull request. AI-assisted contributions are welcome with disclosure and independent verification. Never share secrets or test systems without authorization.
 
 [Browse good-first-issue opportunities](https://github.com/issues?q=is%3Aopen+user%3Ar3con-ng+label%3A%22good+first+issue%22)
-
-## Featured projects
-
-<p align="center">
-  <a href="https://github.com/r3con-ng/Trustlens-AI"><img src="./assets/Trustlens-AI.svg" width="49%" alt="TrustLens AI · Check suspicious links and messages against the evidence behind each flag."/></a>
-  <a href="https://github.com/r3con-ng/Legal-Lite"><img src="./assets/Legal-Lite.svg" width="49%" alt="Legal Lite · Read Indian rental agreements and trace each finding to a clause."/></a>
-  <a href="https://github.com/r3con-ng/GradForge"><img src="./assets/GradForge.svg" width="49%" alt="GradForge · Watch a gradient travel backwards through a computation graph."/></a>
-  <a href="https://github.com/r3con-ng/DevVault"><img src="./assets/DevVault.svg" width="49%" alt="DevVault · Find developer videos, save a queue and follow a learning path."/></a>
-</p>
-
-**Try the demos** &nbsp; [TrustLens AI](https://trustlens-ai-ng.vercel.app/) · [Legal Lite](https://legal-lite-ng.vercel.app/) · [DevVault](https://dev-vault-ng.vercel.app/)
 
 ## GitHub activity
 
